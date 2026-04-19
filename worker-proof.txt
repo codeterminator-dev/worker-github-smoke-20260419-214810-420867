@@ -1,0 +1,2 @@
+This smoke file was created automatically by the worker.
+这是 worker 自动创建的 smoke 文件。
